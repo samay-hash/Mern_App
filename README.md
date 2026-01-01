@@ -1,0 +1,3 @@
+built a MERN Stack web application that allows users to subscribe and contact the site securely. When a user subscribes, their information is saved in MongoDB, and the total subscriber count updates automatically. Similarly, when someone submits a contact message, it is stored safely in the database and the contact statistics increase in real time.
+
+This project demonstrates how to build a full-stack application using MongoDB, Express, React, and Node.js with proper API handling, secure data storage, and real-time dynamic updates. It shows how user interactions connect directly to the backend, update the database, and reflect instantly on the frontend dashboard.
